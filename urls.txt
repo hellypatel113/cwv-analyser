@@ -1,0 +1,4 @@
+# One URL per line. Blank lines and comments are ignored.
+https://frenchbeautyco.com.au/
+https://www.aiza.co/
+https://a313.com.au/

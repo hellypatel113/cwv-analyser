@@ -1,0 +1,26 @@
+[project]
+name = "cwv-analyser"
+version = "0.1.0"
+description = "Collect, store and analyse Core Web Vitals from the PageSpeed Insights API"
+readme = "README.md"
+authors = [
+    { name = "hellyDevx", email = "helly.patel@devxlabs.ai" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+cwv = "cwv_analyser.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.6,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

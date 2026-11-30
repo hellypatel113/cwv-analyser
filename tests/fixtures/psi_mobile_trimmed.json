@@ -1,0 +1,32 @@
+{
+  "_note": "SYNTHETIC test fixture shaped like a PSI v5 response (only the fields the parser reads). Not real measurements. Replace with a trimmed real response once an API run succeeds.",
+  "id": "https://example.com/",
+  "analysisUTCTimestamp": "2026-01-01T00:00:00.000Z",
+  "loadingExperience": {
+    "id": "https://example.com/",
+    "origin_fallback": true,
+    "overall_category": "AVERAGE",
+    "metrics": {}
+  },
+  "originLoadingExperience": {
+    "id": "https://example.com",
+    "overall_category": "AVERAGE",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 3000, "category": "AVERAGE"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 5, "category": "FAST"},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 250, "category": "AVERAGE"}
+    }
+  },
+  "lighthouseResult": {
+    "finalUrl": "https://example.com/",
+    "fetchTime": "2026-01-01T00:00:00.000Z",
+    "categories": {"performance": {"id": "performance", "score": 0.42}},
+    "audits": {
+      "largest-contentful-paint": {"id": "largest-contentful-paint", "numericValue": 5000.0},
+      "cumulative-layout-shift": {"id": "cumulative-layout-shift", "numericValue": 0.02},
+      "total-blocking-time": {"id": "total-blocking-time", "numericValue": 700.0},
+      "first-contentful-paint": {"id": "first-contentful-paint", "numericValue": 2000.0},
+      "speed-index": {"id": "speed-index", "numericValue": 6000.0}
+    }
+  }
+}

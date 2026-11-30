@@ -109,10 +109,8 @@ takes roughly 20-60 seconds, so 3 URLs x 2 strategies x 2 runs takes several min
 
 ## Sample results
 
-Not available yet. The first collection run (2026-11-30) failed because Google rejected
-the API key (`400 API key not valid`), so there is no real data in this repo yet. The
-report and charts will be generated into `reports/` and summarised here after a successful
-`collect`. I'm not including example numbers in the meantime.
+Coming soon. The first collection run across the storefronts in `urls.txt` will be
+summarised here, with charts from `reports/`. Until then this section has no numbers.
 
 ## What I'd add next
 
